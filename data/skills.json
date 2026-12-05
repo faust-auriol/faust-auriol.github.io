@@ -1,22 +1,85 @@
 [
   {
-    "category": "Réseaux & systèmes",
-    "items": ["Réseaux informatiques", "Linux", "Windows Server", "WDS / PXE", "VMware ESXi", "VLAN", "DHCP / DNS", "Active Directory"]
+    "category": "Systèmes",
+    "items": [
+      "Linux",
+      "Debian",
+      "Windows Server",
+      "Active Directory",
+      "DHCP",
+      "DNS",
+      "WDS",
+      "PXE"
+    ]
   },
   {
-    "category": "Bases de données",
-    "items": ["MySQL", "SQL Server", "SQL", "PostgreSQL", "JDBC", "UML", "MERISE"]
+    "category": "Réseaux",
+    "items": [
+      "TCP/IP",
+      "VLAN",
+      "VLSM",
+      "Routage",
+      "Commutation",
+      "Wi-Fi",
+      "Équipements Ubiquiti"
+    ]
+  },
+  {
+    "category": "Cybersécurité · notions",
+    "items": [
+      "Notions de cybersécurité",
+      "Sécurité des systèmes",
+      "Sécurisation des réseaux",
+      "Kali Linux",
+      "Notions de tests d’intrusion",
+      "Sensibilisation à la gestion des vulnérabilités"
+    ]
+  },
+  {
+    "category": "Virtualisation et infrastructures",
+    "items": [
+      "VMware ESXi",
+      "Docker",
+      "Administration de machines virtuelles",
+      "Déploiement de services"
+    ]
   },
   {
     "category": "Développement",
-    "items": ["Java / JavaFX", "Java EE (en cours)", "PHP", "JavaScript", "HTML / CSS", "WINDEV / WEBDEV", "WINDEV Mobile","Python","C","C++"]
+    "items": [
+      "Python",
+      "Java",
+      "PHP",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "WINDEV"
+    ]
+  },
+  {
+    "category": "Bases de données",
+    "items": [
+      "PostgreSQL",
+      "MySQL",
+      "SQL Server",
+      "HFSQL",
+      "SQL"
+    ]
   },
   {
     "category": "Outils",
-    "items": ["Git / GitLab", "GanttProject", "Microsoft Office","Docker", "VMware ESXi", "Wireshark"]
-  },
-  {
-    "category": "Cybersécurité",
-    "items": ["Kali Linux – Pentest", "Notions de cybersécurité"]
+    "items": [
+      "Git",
+      "GitHub",
+      "GitLab",
+      "Wireshark",
+      "Visual Studio Code",
+      "IntelliJ IDEA",
+      "Eclipse",
+      "WampServer",
+      "phpMyAdmin",
+      "GanttProject",
+      "Microsoft Office"
+    ]
   }
 ]
