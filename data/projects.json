@@ -1,12 +1,110 @@
 [
-  { "title": "Installation et configuration d’une machine virtuelle", "reference": "SAÉ 2.03 — BUT Informatique", "category": "BUT Informatique · Semestre 2", "url": "projects/sae-2-03.html" },
-  { "title": "Exploitation d’une base de données", "reference": "SAÉ 2.04 — BUT Informatique", "category": "BUT Informatique · Semestre 2", "url": "projects/sae-2-04.html" },
-  { "title": "Exploration algorithmique", "reference": "SAÉ 2.02 — BUT Informatique", "category": "BUT Informatique · Semestre 2", "url": "projects/sae-2-02.html" },
-  { "title": "Gestion de projet — AudioLearn", "reference": "SAÉ 2.05 — BUT Informatique", "category": "BUT Informatique · Semestre 2", "url": "projects/sae-2-05.html" },
-  { "title": "Travail en équipe — AudioLearn", "reference": "SAÉ 2.06 — BUT Informatique", "category": "BUT Informatique · Semestre 2", "url": "projects/sae-2-06.html" },
-  { "title": "Application de gestion des inscriptions", "category": "Licence Professionnelle", "technologies": ["Java", "JavaFX", "MySQL", "JDBC"], "url": "projects/gestion-inscriptions.html" },
-  { "title": "Mise en place d’un réseau WDS / PXE", "category": "Licence Professionnelle", "technologies": ["WDS", "PXE", "DHCP"], "url": "projects/reseau-wds-pxe.html" },
-  { "title": "Test de sécurité d’un point d’accès Wi-Fi avec Kali Linux", "category": "Licence Professionnelle", "technologies": ["Kali Linux", "Test d’intrusion", "Sécurité réseau"], "url": "projects/securite-wifi-kali.html" },
-  { "title": "Audit de sécurité réseau d’une PME", "description": "Audit d’un environnement réseau virtualisé avec Nmap, énumération FTP/SMB, analyse de vulnérabilités et remédiation.", "category": "Cybersécurité", "technologies": ["Nmap", "SearchSploit", "Metasploit", "Kali Linux"], "url": "projects/audit-securite-reseau.html" },
-  { "title": "Plateforme de ressources pédagogiques – UNIV-MARIEN-NGOUABI (UNIVFST)", "description": "Plateforme web destinée à centraliser et organiser les ressources pédagogiques universitaires par filière et parcours.", "category": "Développement web", "technologies": ["HTML5", "CSS3", "PHP", "MySQL"], "url": "projects/univfst.html", "externalUrl": "https://univfst.free.nf/?i=1" }
+  {
+    "title": "Installation et configuration d’une machine virtuelle",
+    "reference": "SAÉ 2.03 — BUT Informatique",
+    "category": "BUT Informatique · Semestre 2",
+    "url": "projects/sae-2-03.html"
+  },
+  {
+    "title": "Exploitation d’une base de données",
+    "reference": "SAÉ 2.04 — BUT Informatique",
+    "category": "BUT Informatique · Semestre 2",
+    "url": "projects/sae-2-04.html"
+  },
+  {
+    "title": "Exploration algorithmique",
+    "reference": "SAÉ 2.02 — BUT Informatique",
+    "category": "BUT Informatique · Semestre 2",
+    "url": "projects/sae-2-02.html"
+  },
+  {
+    "title": "Gestion de projet — AudioLearn",
+    "reference": "SAÉ 2.05 — BUT Informatique",
+    "category": "BUT Informatique · Semestre 2",
+    "url": "projects/sae-2-05.html"
+  },
+  {
+    "title": "Travail en équipe — AudioLearn",
+    "reference": "SAÉ 2.06 — BUT Informatique",
+    "category": "BUT Informatique · Semestre 2",
+    "url": "projects/sae-2-06.html"
+  },
+  {
+    "title": "Application de gestion des inscriptions",
+    "category": "Licence Professionnelle",
+    "technologies": [
+      "Java",
+      "JavaFX",
+      "MySQL",
+      "JDBC"
+    ],
+    "url": "projects/gestion-inscriptions.html"
+  },
+  {
+    "title": "Mise en place d’un réseau WDS / PXE",
+    "category": "Licence Professionnelle",
+    "technologies": [
+      "WDS",
+      "PXE",
+      "DHCP"
+    ],
+    "url": "projects/reseau-wds-pxe.html"
+  },
+  {
+    "title": "Test de sécurité d’un point d’accès Wi-Fi avec Kali Linux",
+    "category": "Licence Professionnelle",
+    "technologies": [
+      "Kali Linux",
+      "Test d’intrusion",
+      "Sécurité réseau"
+    ],
+    "url": "projects/securite-wifi-kali.html"
+  },
+  {
+    "title": "Audit de sécurité réseau d’une PME",
+    "description": "Audit d’un environnement réseau virtualisé avec Nmap, énumération FTP/SMB, analyse de vulnérabilités et remédiation.",
+    "category": "Cybersécurité",
+    "technologies": [
+      "Nmap",
+      "SearchSploit",
+      "Metasploit",
+      "Kali Linux"
+    ],
+    "url": "projects/audit-securite-reseau.html"
+  },
+  {
+    "title": "Plateforme de ressources pédagogiques – UNIV-MARIEN-NGOUABI (UNIVFST)",
+    "description": "Plateforme web destinée à centraliser et organiser les ressources pédagogiques universitaires par filière et parcours.",
+    "category": "Développement web",
+    "technologies": [
+      "HTML5",
+      "CSS3",
+      "PHP",
+      "MySQL"
+    ],
+    "url": "projects/univfst.html",
+    "externalUrl": "https://univfst.free.nf/?i=1"
+  },
+  {
+    "title": "Application de gestion des incidents",
+    "description": "Conception et développement d’une application de gestion des incidents informatiques avec WINDEV, avec stockage des données dans HFSQL et déploiement dans un environnement Windows Server.",
+    "reference": "Projet réalisé dans le cadre d’une expérience professionnelle · 2024",
+    "category": "Systèmes & développement",
+    "technologies": [
+      "WINDEV",
+      "HFSQL",
+      "Windows Server"
+    ]
+  },
+  {
+    "title": "Prévision de la qualité de l’air — HENDDU",
+    "description": "Participation à un projet collectif de prévision de la qualité de l’air à partir de données environnementales Copernicus CAMS, dans le cadre d’un hackathon universitaire récompensé par un premier prix.",
+    "reference": "Hackathon universitaire · Octobre–novembre 2025",
+    "category": "Données & intelligence artificielle",
+    "technologies": [
+      "Copernicus CAMS",
+      "Analyse de données",
+      "Prévision"
+    ]
+  }
 ]
