@@ -70,15 +70,13 @@ async function renderPortfolioData() {
         card.append(ref);
       }
       if (technologies?.length) card.append(createTagList(technologies, 'project-tags'));
-      const button = document.createElement(url ? 'a' : 'span');
-      button.className = url ? 'button' : 'button button-disabled';
       if (url) {
+        const button = document.createElement('a');
+        button.className = 'button';
         button.href = url;
-      } else {
-        button.setAttribute('aria-disabled', 'true');
+        button.textContent = 'Voir le projet';
+        card.append(button);
       }
-      button.textContent = 'Voir le projet';
-      card.append(button);
       if (externalUrl) {
         const externalButton = document.createElement('a');
         externalButton.className = 'button button-secondary';
