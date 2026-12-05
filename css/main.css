@@ -10,3 +10,64 @@
 
 /* Fiche détaillée de projet */
 .project-hero{padding-bottom:6rem;padding-top:6rem}.project-back-link{color:var(--cyan-deep);display:inline-block;font-family:"DM Mono",monospace;font-size:.72rem;margin-bottom:4rem;text-decoration:none}.project-back-link:hover{text-decoration:underline}.project-hero h1{font-size:clamp(2.8rem,6vw,5.5rem);letter-spacing:-.075em;line-height:.95;margin:0;max-width:13ch}.project-hero h1 span{color:var(--cyan-deep)}.project-section{padding-bottom:6.5rem;padding-top:6.5rem}.project-section-heading{margin-bottom:2.5rem}.project-section-heading h2{font-size:clamp(2rem,4vw,3.5rem);letter-spacing:-.065em;line-height:1;margin:0}.project-section-heading h2 em,.project-qualities h2 em{color:var(--cyan-deep);font-style:normal}.project-overview{background:var(--white);box-shadow:0 0 0 100vmax var(--white);clip-path:inset(0 -100vmax)}.project-overview>p{font-size:1rem;line-height:1.8;max-width:48rem}.project-overview .project-lead{font-size:clamp(1.2rem,2vw,1.5rem);letter-spacing:-.025em;line-height:1.55}.project-work-section{background:var(--paper)}.project-checklist{display:grid;gap:.8rem;list-style:none;margin:0;max-width:50rem;padding:0}.project-checklist li{background:var(--white);border-left:3px solid var(--cyan-deep);border-radius:0 .5rem .5rem 0;padding:1rem 1.15rem}.project-skills-section{background:var(--navy);box-shadow:0 0 0 100vmax var(--navy);clip-path:inset(0 -100vmax);color:var(--white)}.project-skills-section .section-label,.project-skills-section h2 em{color:var(--cyan)}.project-skill-tags{display:flex;flex-wrap:wrap;gap:.7rem;list-style:none;margin:0;padding:0}.project-skill-tags li{background:rgba(255,255,255,.1);border:1px solid rgba(57,214,207,.35);border-radius:999px;color:#e9f7f7;font-size:.9rem;padding:.55rem .85rem}.project-human-section{background:var(--white);box-shadow:0 0 0 100vmax var(--white);clip-path:inset(0 -100vmax)}.project-qualities{display:grid;gap:4rem;grid-template-columns:1fr 1fr}.project-qualities h2{font-size:clamp(1.65rem,3vw,2.5rem);letter-spacing:-.05em;line-height:1.05;margin:.3rem 0 1.4rem}.project-qualities ul{color:var(--muted);margin:0;padding-left:1.2rem}.project-qualities li+li{margin-top:.45rem}.project-visual-section{background:var(--paper)}.project-image-placeholder{margin:0;max-width:58rem}.project-image-placeholder>div{align-items:center;background:linear-gradient(135deg,#e4f0f3,#f9fbfc);border:1px dashed #8eb7be;color:var(--cyan-deep);display:flex;height:min(45vw,28rem);justify-content:center;min-height:16rem}.project-image-placeholder span{font-family:"DM Mono",monospace;font-size:.78rem}.project-image-placeholder figcaption{color:var(--muted);font-size:.82rem;margin-top:.85rem}.project-return-section{padding-bottom:5rem;padding-top:5rem}@media(max-width:48rem){.project-hero{padding-bottom:4.5rem;padding-top:4.5rem}.project-back-link{margin-bottom:2.5rem}.project-section{padding-bottom:4.5rem;padding-top:4.5rem}.project-qualities{gap:3rem;grid-template-columns:1fr}.project-image-placeholder>div{height:55vw}.project-return-section{padding-bottom:4rem;padding-top:4rem}}
+
+/* Ajustements du contenu et de la hiérarchie des sections */
+.hero-domains {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  list-style: none;
+  margin: 1.25rem 0 .65rem;
+  padding: 0;
+}
+.hero-domains li {
+  background: rgba(57, 214, 207, .13);
+  border: 1px solid rgba(8, 158, 170, .24);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: .75rem;
+  font-weight: 800;
+  padding: .35rem .7rem;
+}
+.hero-stage {
+  color: var(--muted);
+  font-size: .82rem;
+  margin: .5rem 0 0;
+}
+.about-layout { display: block; }
+.about-copy {
+  font-size: 1rem;
+  letter-spacing: 0;
+  line-height: 1.8;
+  max-width: 68rem;
+}
+.about-copy > p { margin: 0 0 1rem; }
+.about-subsection { margin-top: 2.5rem; }
+.about-subsection h3 {
+  color: var(--cyan-deep);
+  font-size: 1.35rem;
+  letter-spacing: -.03em;
+  margin: 0 0 .85rem;
+}
+.about-subsection p { margin: 0 0 .85rem; }
+.about-paths {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 1rem 0;
+}
+.about-paths article {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: .85rem;
+  padding: 1.2rem;
+}
+.about-paths h4 { font-size: 1rem; margin: 0 0 .6rem; }
+.about-paths article p { color: var(--muted); margin: 0; }
+.journey-group { min-width: 0; }
+.journey-group .timeline-title { min-height: 1.5rem; }
+@media (max-width: 48rem) {
+  .about-paths { grid-template-columns: 1fr; }
+  .hero-domains { gap: .4rem; }
+  .hero-domains li { font-size: .7rem; }
+}
