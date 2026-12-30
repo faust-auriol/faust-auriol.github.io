@@ -38,7 +38,7 @@ async function renderPortfolioData() {
 
     const skills = await skillsResponse.json();
     const projects = await projectsResponse.json();
-    skills.forEach(({ category, items }) => {
+    if (skillsList) skills.forEach(({ category, items }) => {
       const card = document.createElement('article');
       card.className = 'skill-category';
       const title = document.createElement('h3');
@@ -76,6 +76,7 @@ async function renderPortfolioData() {
         button.className = 'button';
         button.href = url;
         button.textContent = 'Voir le projet';
+        button.setAttribute('aria-label', `Voir le projet : ${title}`);
         card.append(button);
       }
       if (externalUrl) {
