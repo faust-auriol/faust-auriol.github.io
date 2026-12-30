@@ -2,58 +2,187 @@
   "sae-2-04": {
     "category": "SAÉ 2.04 — BUT Informatique",
     "title": "Exploitation d’une base de données",
-    "presentation": ["Cette SAÉ consistait à exploiter les données publiques de Parcoursup afin de les importer dans une base de données relationnelle puis de les analyser. Nous avons étudié la structure d’un fichier contenant plusieurs milliers d’enregistrements et plus d’une centaine de colonnes.", "Après l’importation des données, nous avons réalisé différentes requêtes SQL permettant d’obtenir des informations pertinentes sur les formations et les candidats. Une partie statistique était également demandée afin de confirmer ou d’infirmer plusieurs affirmations à partir des données disponibles.", "Cette réalisation nous a permis de comprendre l’importance de l’organisation des données, de leur qualité ainsi que leur utilisation dans l’aide à la décision."],
-    "work": ["Importation de données publiques de Parcoursup dans une base de données relationnelle.", "Étude de la structure d’un fichier comportant plusieurs milliers d’enregistrements et plus d’une centaine de colonnes.", "Réalisation de requêtes SQL sur les formations et les candidats.", "Analyse statistique à partir des données disponibles."],
-    "skills": ["Conception et exploitation d’une base de données relationnelle", "SQL", "Importation et nettoyage de données", "Analyse statistique de données", "Visualisation et interprétation de résultats"],
-    "soft": ["Esprit d’analyse", "Rigueur méthodologique", "Esprit critique"],
-    "other": ["Analyse de résultats", "Synthèse d’informations", "Communication écrite"]
+    "presentation": [
+      "Cette SAÉ consistait à exploiter les données publiques de Parcoursup afin de les importer dans une base de données relationnelle puis de les analyser. Nous avons étudié la structure d’un fichier contenant plusieurs milliers d’enregistrements et plus d’une centaine de colonnes.",
+      "Après l’importation des données, nous avons réalisé différentes requêtes SQL permettant d’obtenir des informations pertinentes sur les formations et les candidats. Une partie statistique était également demandée afin de confirmer ou d’infirmer plusieurs affirmations à partir des données disponibles.",
+      "Cette réalisation nous a permis de comprendre l’importance de l’organisation des données, de leur qualité ainsi que leur utilisation dans l’aide à la décision."
+    ],
+    "work": [
+      "Importation de données publiques de Parcoursup dans une base de données relationnelle.",
+      "Étude de la structure d’un fichier comportant plusieurs milliers d’enregistrements et plus d’une centaine de colonnes.",
+      "Réalisation de requêtes SQL sur les formations et les candidats.",
+      "Analyse statistique à partir des données disponibles."
+    ],
+    "skills": [
+      "Conception et exploitation d’une base de données relationnelle",
+      "SQL",
+      "Importation et nettoyage de données",
+      "Analyse statistique de données",
+      "Visualisation et interprétation de résultats"
+    ],
+    "soft": [
+      "Esprit d’analyse",
+      "Rigueur méthodologique",
+      "Esprit critique"
+    ],
+    "other": [
+      "Analyse de résultats",
+      "Synthèse d’informations",
+      "Communication écrite"
+    ]
   },
   "sae-2-02": {
     "category": "SAÉ 2.02 — BUT Informatique",
     "title": "Exploration algorithmique",
-    "presentation": ["L’objectif de cette réalisation était de développer une application capable de comparer différents itinéraires de transport entre plusieurs villes.", "Le projet reposait sur les principes de la programmation orientée objet et de la modélisation UML. Nous avons créé différentes classes représentant les villes, les connexions et les graphes.", "Le système devait prendre en compte plusieurs critères comme le prix, la durée ou les émissions de CO₂. Plusieurs versions du projet ont été développées afin d’ajouter progressivement des fonctionnalités plus avancées.", "Cette réalisation nous a permis de mettre en pratique les notions d’algorithmique, de graphes et de programmation Java."],
-    "work": ["Développement d’une application de comparaison d’itinéraires de transport entre plusieurs villes.", "Création de classes représentant les villes, les connexions et les graphes.", "Prise en compte du prix, de la durée et des émissions de CO₂.", "Évolution progressive des fonctionnalités du projet."],
-    "skills": ["Programmation orientée objet en Java", "UML", "Manipulation de graphes", "Développement d’algorithmes", "Structures de données"],
-    "soft": ["Logique", "Esprit d’équipe", "Persévérance"],
-    "other": ["Résolution de problèmes", "Analyse de besoins", "Travail collaboratif"]
+    "presentation": [
+      "L’objectif de cette réalisation était de développer une application capable de comparer différents itinéraires de transport entre plusieurs villes.",
+      "Le projet reposait sur les principes de la programmation orientée objet et de la modélisation UML. Nous avons créé différentes classes représentant les villes, les connexions et les graphes.",
+      "Le système devait prendre en compte plusieurs critères comme le prix, la durée ou les émissions de CO₂. Plusieurs versions du projet ont été développées afin d’ajouter progressivement des fonctionnalités plus avancées.",
+      "Cette réalisation nous a permis de mettre en pratique les notions d’algorithmique, de graphes et de programmation Java."
+    ],
+    "work": [
+      "Développement d’une application de comparaison d’itinéraires de transport entre plusieurs villes.",
+      "Création de classes représentant les villes, les connexions et les graphes.",
+      "Prise en compte du prix, de la durée et des émissions de CO₂.",
+      "Évolution progressive des fonctionnalités du projet."
+    ],
+    "skills": [
+      "Programmation orientée objet en Java",
+      "UML",
+      "Manipulation de graphes",
+      "Développement d’algorithmes",
+      "Structures de données"
+    ],
+    "soft": [
+      "Logique",
+      "Esprit d’équipe",
+      "Persévérance"
+    ],
+    "other": [
+      "Résolution de problèmes",
+      "Analyse de besoins",
+      "Travail collaboratif"
+    ]
   },
   "sae-2-05": {
     "category": "SAÉ 2.05 — BUT Informatique",
     "title": "Gestion de projet — AudioLearn",
-    "presentation": ["Cette réalisation avait pour objectif de découvrir les différentes étapes de la gestion de projet à travers la création d’une application mobile innovante.", "Notre équipe a imaginé AudioLearn, une application combinant livres audio, apprentissage des langues et intelligence artificielle.", "Nous avons défini le concept du produit, identifié le public cible et étudié la concurrence présente sur le marché. Nous avons également élaboré une stratégie commerciale, construit un modèle économique et réalisé une étude de faisabilité.", "Le projet nous a permis de comprendre les différentes dimensions d’un projet numérique, depuis l’idée initiale jusqu’à sa présentation auprès d’un public.", "J’occupais le rôle de chargé de communication au sein de l’équipe."],
-    "work": ["Définition du concept du produit et identification du public cible.", "Étude de la concurrence présente sur le marché.", "Élaboration d’une stratégie commerciale, d’un modèle économique et d’une étude de faisabilité.", "Communication au sein de l’équipe."],
-    "skills": ["Gestion et organisation d’un projet numérique", "Analyse des besoins des utilisateurs", "Réalisation de maquettes et supports de présentation", "Étude de marché dans le domaine du numérique", "Utilisation d’outils collaboratifs de gestion de projet"],
-    "soft": ["Créativité", "Esprit d’initiative", "Sens des responsabilités"],
-    "other": ["Communication", "Gestion du temps", "Travail en équipe", "Présentation d’idées"]
+    "presentation": [
+      "Cette réalisation avait pour objectif de découvrir les différentes étapes de la gestion de projet à travers la création d’une application mobile innovante.",
+      "Notre équipe a imaginé AudioLearn, une application combinant livres audio, apprentissage des langues et intelligence artificielle.",
+      "Nous avons défini le concept du produit, identifié le public cible et étudié la concurrence présente sur le marché. Nous avons également élaboré une stratégie commerciale, construit un modèle économique et réalisé une étude de faisabilité.",
+      "Le projet nous a permis de comprendre les différentes dimensions d’un projet numérique, depuis l’idée initiale jusqu’à sa présentation auprès d’un public.",
+      "J’occupais le rôle de chargé de communication au sein de l’équipe."
+    ],
+    "work": [
+      "Définition du concept du produit et identification du public cible.",
+      "Étude de la concurrence présente sur le marché.",
+      "Élaboration d’une stratégie commerciale, d’un modèle économique et d’une étude de faisabilité.",
+      "Communication au sein de l’équipe."
+    ],
+    "skills": [
+      "Gestion et organisation d’un projet numérique",
+      "Analyse des besoins des utilisateurs",
+      "Réalisation de maquettes et supports de présentation",
+      "Étude de marché dans le domaine du numérique",
+      "Utilisation d’outils collaboratifs de gestion de projet"
+    ],
+    "soft": [
+      "Créativité",
+      "Esprit d’initiative",
+      "Sens des responsabilités"
+    ],
+    "other": [
+      "Communication",
+      "Gestion du temps",
+      "Travail en équipe",
+      "Présentation d’idées"
+    ]
   },
   "sae-2-06": {
     "category": "SAÉ 2.06 — BUT Informatique",
     "title": "Travail en équipe — AudioLearn",
-    "presentation": ["Cette réalisation était consacrée au travail en équipe et à la communication autour d’un projet informatique.", "À travers la présentation du projet AudioLearn, nous avons appris à préparer une soutenance orale structurée et à présenter efficacement notre travail devant un public.", "Chaque membre du groupe avait un rôle précis afin de contribuer à la réussite de la présentation.", "Nous avons conçu un diaporama mettant en valeur les fonctionnalités principales de l’application, notamment les livres audio, la traduction linguistique et l’intelligence artificielle.", "Cette réalisation nous a permis de développer nos compétences de communication et de collaboration tout en valorisant le travail réalisé durant le projet de gestion."],
-    "work": ["Préparation d’une soutenance orale structurée.", "Présentation du projet AudioLearn devant un public.", "Conception d’un diaporama valorisant les fonctionnalités principales de l’application.", "Répartition des rôles au sein du groupe."],
-    "skills": ["Création de supports numériques de présentation", "Présentation d’un projet informatique", "Valorisation d’un produit numérique", "Utilisation d’outils bureautiques et de présentation", "Communication autour d’un projet technologique"],
-    "soft": ["Esprit d’équipe", "Confiance en soi", "Écoute active"],
-    "other": ["Expression orale", "Argumentation", "Gestion du stress", "Communication professionnelle"]
+    "presentation": [
+      "Cette réalisation était consacrée au travail en équipe et à la communication autour d’un projet informatique.",
+      "À travers la présentation du projet AudioLearn, nous avons appris à préparer une soutenance orale structurée et à présenter efficacement notre travail devant un public.",
+      "Chaque membre du groupe avait un rôle précis afin de contribuer à la réussite de la présentation.",
+      "Nous avons conçu un diaporama mettant en valeur les fonctionnalités principales de l’application, notamment les livres audio, la traduction linguistique et l’intelligence artificielle.",
+      "Cette réalisation nous a permis de développer nos compétences de communication et de collaboration tout en valorisant le travail réalisé durant le projet de gestion."
+    ],
+    "work": [
+      "Préparation d’une soutenance orale structurée.",
+      "Présentation du projet AudioLearn devant un public.",
+      "Conception d’un diaporama valorisant les fonctionnalités principales de l’application.",
+      "Répartition des rôles au sein du groupe."
+    ],
+    "skills": [
+      "Création de supports numériques de présentation",
+      "Présentation d’un projet informatique",
+      "Valorisation d’un produit numérique",
+      "Utilisation d’outils bureautiques et de présentation",
+      "Communication autour d’un projet technologique"
+    ],
+    "soft": [
+      "Esprit d’équipe",
+      "Confiance en soi",
+      "Écoute active"
+    ],
+    "other": [
+      "Expression orale",
+      "Argumentation",
+      "Gestion du stress",
+      "Communication professionnelle"
+    ]
   },
   "gestion-inscriptions": {
     "category": "Licence Professionnelle",
     "title": "Application de gestion des inscriptions",
-    "presentation": ["Projet réalisé en Licence Professionnelle en Informatique.", "Il s’agit d’une application de gestion des inscriptions."],
-    "skills": ["Java", "JavaFX", "MySQL", "JDBC"]
+    "presentation": [
+      "Projet réalisé en Licence Professionnelle en Informatique.",
+      "Il s’agit d’une application de gestion des inscriptions."
+    ],
+    "skills": [
+      "Java",
+      "JavaFX",
+      "MySQL",
+      "JDBC"
+    ]
   },
   "reseau-wds-pxe": {
     "category": "Licence Professionnelle",
     "title": "Mise en place d’un réseau WDS / PXE",
-    "presentation": ["Ce projet portait sur la mise en place d’un environnement WDS / PXE pour le déploiement Windows par le réseau."],
-    "work": ["Mise en place d’un environnement WDS / PXE.", "Utilisation de DHCP.", "Démarrage d’une machine depuis le réseau.", "Configuration du démarrage réseau depuis le BIOS / UEFI.", "Déploiement Windows par le réseau."],
-    "skills": ["WDS", "PXE", "DHCP"]
+    "presentation": [
+      "Ce projet portait sur la mise en place d’un environnement WDS / PXE pour le déploiement Windows par le réseau."
+    ],
+    "work": [
+      "Mise en place d’un environnement WDS / PXE.",
+      "Utilisation de DHCP.",
+      "Démarrage d’une machine depuis le réseau.",
+      "Configuration du démarrage réseau depuis le BIOS / UEFI.",
+      "Déploiement Windows par le réseau."
+    ],
+    "skills": [
+      "WDS",
+      "PXE",
+      "DHCP"
+    ]
   },
   "securite-wifi-kali": {
     "category": "Licence Professionnelle",
     "title": "Test de sécurité d’un point d’accès Wi-Fi avec Kali Linux",
-    "presentation": ["Projet réalisé avec Kali Linux autour de la sécurité réseau et du test de sécurité d’un point d’accès Wi-Fi."],
-    "work": ["Test de sécurité d’un point d’accès Wi-Fi.", "Utilisation de commandes et d’outils de test d’intrusion.", "Travail autour de la sécurité réseau."],
-    "skills": ["Kali Linux", "Test d’intrusion", "Sécurité réseau"]
+    "presentation": [
+      "Projet réalisé avec Kali Linux autour de la sécurité réseau et du test de sécurité d’un point d’accès Wi-Fi."
+    ],
+    "work": [
+      "Test de sécurité d’un point d’accès Wi-Fi.",
+      "Utilisation de commandes et d’outils de test d’intrusion.",
+      "Travail autour de la sécurité réseau."
+    ],
+    "skills": [
+      "Kali Linux",
+      "Test d’intrusion",
+      "Sécurité réseau"
+    ]
   },
   "univfst": {
     "category": "Développement web",
@@ -64,7 +193,9 @@
         "tone": "paper",
         "label": "01 — PRÉSENTATION",
         "title": "Présentation du projet",
-        "paragraphs": ["Plateforme web destinée à centraliser et organiser les ressources pédagogiques universitaires par filière et parcours."]
+        "paragraphs": [
+          "Plateforme web destinée à centraliser et organiser les ressources pédagogiques universitaires par filière et parcours."
+        ]
       },
       {
         "tone": "white",
@@ -85,13 +216,21 @@
         "tone": "paper",
         "label": "03 — TECHNOLOGIES",
         "title": "Technologies et hébergement",
-        "items": ["HTML5", "CSS3", "PHP", "MySQL", "Hébergement : InfinityFree."]
+        "items": [
+          "HTML5",
+          "CSS3",
+          "PHP",
+          "MySQL",
+          "Hébergement : InfinityFree."
+        ]
       },
       {
         "tone": "white",
         "label": "04 — RÉALISATION",
         "title": "Développement assisté par IA",
-        "paragraphs": ["Le développement a été réalisé avec l'assistance de GitHub Copilot dans VS Code. J'ai défini les besoins, orienté le développement à travers des instructions, suivi les modifications et vérifié le résultat."]
+        "paragraphs": [
+          "Le développement a été réalisé avec l'assistance de GitHub Copilot dans VS Code. J'ai défini les besoins, orienté le développement à travers des instructions, suivi les modifications et vérifié le résultat."
+        ]
       }
     ]
   },
@@ -184,11 +323,11 @@
           {
             "title": "FTP · vsftpd 2.3.4",
             "paragraphs": [
-                "La connexion anonyme à la cible initiale 192.168.56.101 est acceptée. Le répertoire racine a pu être consulté ; la tentative de dépôt d’un fichier dans le répertoire testé a été refusée."
+              "La connexion anonyme à la cible initiale 192.168.56.101 est acceptée. Le répertoire racine a pu être consulté ; la tentative de dépôt d’un fichier dans le répertoire testé a été refusée."
             ],
-              "commands": [
-                "ftp 192.168.56.101"
-              ],
+            "commands": [
+              "ftp 192.168.56.101"
+            ],
             "figures": [
               {
                 "src": "../assets/images/projects/audit-securite-reseau/06-connexion-ftp-anonyme.png",
@@ -200,11 +339,11 @@
           {
             "title": "SMB · Samba 3.0.20",
             "paragraphs": [
-                "L’analyse Nmap a identifié Samba 3.0.20-Debian sur la cible initiale 192.168.56.101 et une signature SMB désactivée. L’énumération des partages a ensuite permis une connexion anonyme au partage tmp. Un test d’écriture avec un fichier de contrôle a réussi, puis le fichier a été supprimé. Ce constat décrit les droits observés sur la cible initiale, pas une exécution de code."
+              "L’analyse Nmap a identifié Samba 3.0.20-Debian sur la cible initiale 192.168.56.101 et une signature SMB désactivée. L’énumération des partages a ensuite permis une connexion anonyme au partage tmp. Un test d’écriture avec un fichier de contrôle a réussi, puis le fichier a été supprimé. Ce constat décrit les droits observés sur la cible initiale, pas une exécution de code."
             ],
-              "commands": [
-                "sudo nmap -Pn -p 139,445 -sV -sC 192.168.56.101"
-              ],
+            "commands": [
+              "sudo nmap -Pn -p 139,445 -sV -sC 192.168.56.101"
+            ],
             "figures": [
               {
                 "src": "../assets/images/projects/audit-securite-reseau/07-enumeration-smb.png",
@@ -226,11 +365,11 @@
           {
             "title": "vsftpd 2.3.4 · porte dérobée historique",
             "paragraphs": [
-                "La recherche SearchSploit fait ressortir une porte dérobée historiquement associée à certaines versions compromises de vsftpd 2.3.4 (CVE-2011-2523). La présence de cette version dans une bannière ne prouve pas que le binaire installé provient de l’archive compromise ni que le comportement concerné est présent. Cette piste n’a pas été confirmée techniquement sur la cible."
+              "La recherche SearchSploit fait ressortir une porte dérobée historiquement associée à certaines versions compromises de vsftpd 2.3.4 (CVE-2011-2523). La présence de cette version dans une bannière ne prouve pas que le binaire installé provient de l’archive compromise ni que le comportement concerné est présent. Cette piste n’a pas été confirmée techniquement sur la cible."
             ],
-              "commands": [
-                "searchsploit vsftpd 2.3.4"
-              ],
+            "commands": [
+              "searchsploit vsftpd 2.3.4"
+            ],
             "figures": [
               {
                 "src": "../assets/images/projects/audit-securite-reseau/05-recherche-vulnerabilite-vsftpd.png",
@@ -242,11 +381,11 @@
           {
             "title": "Samba 3.0.20 · CVE-2007-2447",
             "paragraphs": [
-                "SearchSploit signale une piste liée à CVE-2007-2447, concernant l’option username map script dans Samba 3.0.20 à 3.0.25rc3. La vulnérabilité dépend de la présence et de la configuration de cette option ainsi que de l’exposition du service. La seule version détectée ne prouve pas que la cible satisfait les prérequis ; CVE-2007-2447 n’a pas été confirmée techniquement."
+              "SearchSploit signale une piste liée à CVE-2007-2447, concernant l’option username map script dans Samba 3.0.20 à 3.0.25rc3. La vulnérabilité dépend de la présence et de la configuration de cette option ainsi que de l’exposition du service. La seule version détectée ne prouve pas que la cible satisfait les prérequis ; CVE-2007-2447 n’a pas été confirmée techniquement."
             ],
-              "commands": [
-                "searchsploit Samba 3.0.20"
-              ],
+            "commands": [
+              "searchsploit Samba 3.0.20"
+            ],
             "figures": [
               {
                 "src": "../assets/images/projects/audit-securite-reseau/08-recherche-vulnerabilite-samba.png",
@@ -258,12 +397,12 @@
           {
             "title": "Module Metasploit · analyse documentaire uniquement",
             "paragraphs": [
-                "Le module exploit/multi/samba/usermap_script a été recherché dans Metasploit et sa fiche consultée. La documentation précise les prérequis liés à la configuration username map script et au service SMB concerné. Le module n’a pas été lancé : aucun exploit Metasploit n’a été exécuté et aucune vulnérabilité n’est revendiquée comme confirmée."
+              "Le module exploit/multi/samba/usermap_script a été recherché dans Metasploit et sa fiche consultée. La documentation précise les prérequis liés à la configuration username map script et au service SMB concerné. Le module n’a pas été lancé : aucun exploit Metasploit n’a été exécuté et aucune vulnérabilité n’est revendiquée comme confirmée."
             ],
-              "commands": [
-                "msfconsole -q",
-                "search CVE-2007-2447"
-              ],
+            "commands": [
+              "msfconsole -q",
+              "search CVE-2007-2447"
+            ],
             "figures": [
               {
                 "src": "../assets/images/projects/audit-securite-reseau/09-investigation-metasploit.png",
@@ -399,6 +538,41 @@
           }
         ]
       }
+    ]
+  },
+  "gestion-incidents": {
+    "category": "Systèmes & développement",
+    "title": "Application de gestion des incidents",
+    "presentation": [
+      "Conception et développement d’une application de gestion des incidents informatiques avec WINDEV. Les données sont stockées dans une base HFSQL et l’application a été déployée dans un environnement Windows Server."
+    ],
+    "work": [
+      "Conception et développement d’une application de gestion des incidents informatiques avec WINDEV.",
+      "Stockage et gestion des données avec HFSQL.",
+      "Déploiement de l’application dans un environnement Windows Server."
+    ],
+    "skills": [
+      "WINDEV",
+      "HFSQL",
+      "Windows Server"
+    ]
+  },
+  "henddu": {
+    "category": "Données & intelligence artificielle",
+    "title": "Prévision de la qualité de l’air — HENDDU",
+    "presentation": [
+      "Participation à un projet collectif de prévision de la qualité de l’air à partir de données environnementales Copernicus CAMS, dans le cadre d’un hackathon universitaire récompensé par un premier prix."
+    ],
+    "work": [
+      "Participation à un projet collectif consacré à la prévision de la qualité de l’air.",
+      "Exploitation de données environnementales issues de Copernicus CAMS.",
+      "Contribution au travail d’équipe dans le cadre du hackathon universitaire."
+    ],
+    "skills": [
+      "Copernicus CAMS",
+      "Analyse de données",
+      "Prévision",
+      "Travail en équipe"
     ]
   }
 }
