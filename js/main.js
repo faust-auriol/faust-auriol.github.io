@@ -27,7 +27,7 @@ function createTagList(items, className) {
 async function renderPortfolioData() {
   const skillsList = document.querySelector('#skills-list');
   const projectsList = document.querySelector('#projects-list');
-  if (!skillsList || !projectsList) return;
+  if (!skillsList && !projectsList) return;
 
   try {
     const [skillsResponse, projectsResponse] = await Promise.all([
@@ -47,6 +47,7 @@ async function renderPortfolioData() {
       skillsList.append(card);
     });
 
+    if (!projectsList) return;
     projects.forEach(({ title, description, technologies, category, url, reference, externalUrl }, index) => {
       const card = document.createElement('article');
       card.className = 'project-card';
