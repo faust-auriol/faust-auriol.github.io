@@ -446,3 +446,18 @@ img {
     text-align: center;
   }
 }
+
+/* Page catalogue des projets */
+.projects-catalog-hero { padding-bottom: 3rem; }
+.projects-catalog-hero .project-back-link { margin-bottom: 2rem; }
+.projects-catalog-hero h1 { margin-bottom: 1.4rem; }
+.projects-intro { color: var(--muted); font-size: 1.05rem; line-height: 1.8; max-width: 53rem; }
+.projects-counters { border-top: 1px solid var(--line); display:flex; flex-wrap:wrap; gap:1rem 2rem; margin-top:2rem; padding-top:1.2rem; color:var(--muted); font-size:.8rem; }
+.projects-counters strong { color:var(--cyan-deep); font-size:1.2rem; margin-right:.35rem; }
+.projects-catalog-section { padding-top:2rem; }
+.projects-catalog-section .project-card { min-height:19rem; }
+.projects-catalog-section .project-ref { font-size:.76rem; margin:.25rem 0 1rem; }
+@media(max-width:48rem) {
+  .projects-catalog-hero { padding-top:3rem; }
+  .projects-catalog-section .project-card { min-height:16rem; }
+}
