@@ -71,3 +71,35 @@
   .hero-domains { gap: .4rem; }
   .hero-domains li { font-size: .7rem; }
 }
+
+
+/* Accès direct au catalogue des réalisations depuis l’accueil */
+.project-discovery-section {
+  background: var(--white);
+  box-shadow: 0 0 0 100vmax var(--white);
+  clip-path: inset(0 -100vmax);
+  padding-bottom: 4.5rem;
+  padding-top: 4.5rem;
+}
+.project-discovery-content {
+  align-items: center;
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+}
+.project-discovery-content h2 {
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  letter-spacing: -.065em;
+  line-height: 1;
+  margin: 0;
+}
+.project-discovery-content h2 em { color: var(--cyan-deep); font-style: normal; }
+.project-discovery-content p:not(.section-label) {
+  color: var(--muted);
+  margin: .85rem 0 0;
+  max-width: 42rem;
+}
+.project-discovery-content .button { flex: none; }
+@media (max-width: 48rem) {
+  .project-discovery-content { align-items: flex-start; flex-direction: column; }
+}
