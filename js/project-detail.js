@@ -103,7 +103,7 @@ function createReturnSection() {
   section.className = 'project-return-section';
   const returnButton = document.createElement('a');
   returnButton.className = 'button';
-  returnButton.href = '../index.html#projets';
+  returnButton.href = '../projets.html#projets';
   returnButton.textContent = '← Retour aux projets';
   section.append(returnButton);
   return section;
@@ -173,7 +173,7 @@ async function renderProjectDetail() {
     hero.className = 'project-hero';
     const backLink = document.createElement('a');
     backLink.className = 'project-back-link';
-    backLink.href = '../index.html#projets';
+    backLink.href = '../projets.html#projets';
     backLink.textContent = '← Retour aux projets';
     const category = document.createElement('p');
     category.className = 'eyebrow';
