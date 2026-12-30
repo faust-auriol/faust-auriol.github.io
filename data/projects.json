@@ -94,7 +94,8 @@
       "WINDEV",
       "HFSQL",
       "Windows Server"
-    ]
+    ],
+    "url": "projects/gestion-incidents.html"
   },
   {
     "title": "Prévision de la qualité de l’air — HENDDU",
@@ -105,6 +106,7 @@
       "Copernicus CAMS",
       "Analyse de données",
       "Prévision"
-    ]
+    ],
+    "url": "projects/henddu.html"
   }
 ]
